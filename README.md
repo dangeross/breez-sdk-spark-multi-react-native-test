@@ -23,10 +23,10 @@ Each version is maintained in its own git branch:
 
 ### ✅ Compatible Versions (Tested)
 - [rn-0.78.3](../../tree/rn-0.78.3) - React Native 0.78.3 ✅ Fully tested and working
+- [rn-0.76.9](../../tree/rn-0.76.9) - React Native 0.76.9 ✅ Tested and working
 
-### 🔄 Untested (Likely Compatible based on 0.78.3)
+### 🔄 Untested (Likely Compatible based on 0.76.9 and 0.78.3)
 - [rn-0.77.3](../../tree/rn-0.77.3) - React Native 0.77.3
-- [rn-0.76.9](../../tree/rn-0.76.9) - React Native 0.76.9
 
 ### ⚠️ Known Issues (Codegen incompatibility)
 - [rn-0.75.5](../../tree/rn-0.75.5) - React Native 0.75.5 - Codegen generates `EventEmitterCallback` type not available
@@ -51,7 +51,6 @@ To test a specific React Native version:
 
 ```bash
 git checkout rn-<version>
-cd BreezTest
 npm install  # or yarn install
 npx pod-install  # for iOS
 npx react-native run-android  # for Android
